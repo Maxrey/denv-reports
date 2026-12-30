@@ -1,0 +1,7 @@
+# raw data and full-size figures stay on this computer
+data/pos/*
+data/neg/*
+!data/*/.gitkeep
+figures/
+__pycache__/
+.ipynb_checkpoints/

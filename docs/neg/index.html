@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ESI− features</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" media="print" onload="this.media='all'"><link rel="stylesheet" href="../style.css"></head><body><div class="bar"><a href="../index.html">DENV endometabolome</a><nav><a href="../pos/index.html">ESI+</a><a href="../neg/index.html">ESI−</a></nav></div><main>
+<div class="index" data-mode="neg"><header class="top"><h1>Negative mode (ESI−)</h1>
+<p>7 features change significantly: 4 are lower in infected cells and 3 are higher.
+Select a feature to open its report.</p></header>
+<section class="tools" aria-label="Filters">
+<label class="find">Search by RT, <em>m/z</em> or ID<input id="q-neg" type="search" autocomplete="off"></label>
+<fieldset><legend>In infected cells</legend>
+<label><input type="radio" name="dir-neg" value="" id="d0-neg" checked><span>All</span></label>
+<label><input type="radio" name="dir-neg" value="up" id="d1-neg"><span><i class="up">▲</i> Higher <small>3</small></span></label>
+<label><input type="radio" name="dir-neg" value="down" id="d2-neg"><span><i class="down">▼</i> Lower <small>4</small></span></label></fieldset>
+</section>
+<p class="count" aria-live="polite"></p>
+<div class="scroll"><table class="list"><thead><tr>
+<th data-k="i"><button type="button">ID</button></th>
+<th data-k="rt" class="n"><button type="button">RT (min)</button></th>
+<th data-k="mz" class="n"><button type="button"><em>m/z</em></button></th>
+<th data-k="fc" class="n"><button type="button">Fold change</button></th>
+<th data-k="p" class="n"><button type="button">Adj. p-value</button></th></tr></thead><tbody></tbody></table></div>
+<p class="fine">Fold change is the median peak area in infected cells divided by the median in control cells.
+</p>
+<script type="application/json" class="data">[{"c":"1-NEG","i":1,"mz":511.2726,"rt":7.34,"fc":0.5592,"p":0.0008707934351245,"n":"7.34_511.2726m/z","u":"001.html"},{"c":"2-NEG","i":2,"mz":513.2884,"rt":8.92,"fc":0.5725,"p":0.0027028952008826,"n":"8.92_513.2884m/z","u":"002.html"},{"c":"5-NEG","i":5,"mz":619.2883,"rt":13.89,"fc":3.1449,"p":0.0007905314243044,"n":"13.89_619.2883m/z","u":"005.html"},{"c":"6-NEG","i":6,"mz":495.2779,"rt":13.96,"fc":0.6158,"p":0.0007905314243044,"n":"13.96_495.2779m/z","u":"006.html"},{"c":"7-NEG","i":7,"mz":621.3042,"rt":14.9,"fc":1.944,"p":0.0089492269120663,"n":"14.90_621.3042m/z","u":"007.html"},{"c":"8-NEG","i":8,"mz":621.3046,"rt":15.49,"fc":1.8265,"p":0.0051899580646004,"n":"15.49_621.3046m/z","u":"008.html"},{"c":"10-NEG","i":10,"mz":860.5468,"rt":19.6,"fc":0.1245,"p":0.005198241342992,"n":"19.60_860.5468m/z","u":"010.html"}]</script></div></main><dialog id="big"><button type="button" id="shut">Close</button><img alt=""></dialog><script src="../app.js"></script></body></html>
